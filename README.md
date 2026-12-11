@@ -1,6 +1,6 @@
 # Salesforce CPQ Playwright + Pytest Test Automation Framework
 
-An enterprise-grade, pure-Python test automation framework built specifically for **Salesforce CPQ (Configure, Price, Quote)**. Designed following modern modular architecture principles (inspired by industry 10-layer enterprise test architecture), combining headless API data staging with Playwright Shadow DOM UI automation.
+An enterprise-grade, pure-Python test automation framework built specifically for **Salesforce CPQ (Configure, Price, Quote)**. Designed following modern modular architecture principles , combining headless API data staging with Playwright UI automation.
 
 ---
 
@@ -26,7 +26,7 @@ salesforce-cpq-playwright-pytest/
 ├── components/             # Reusable UI component dialogs (PricebookDialogComponent, etc.)
 ├── config/                 # Settings & multi-env loaders (.env, .env.qa, .env.dev, .env.uat)
 ├── endpoints/              # Salesforce REST API endpoints (Account, Contact, Opp, Quote, Order, Contract)
-├── fixtures/               # Modular pytest fixtures (api_fixtures, page_fixtures, data_fixtures, workflow_fixtures)
+├── fixtures/               # Modular pytest fixtures (api_fixtures, page_fixtures, data_fixtures, lworkflow_fixtures)
 ├── pages/                  # Page Object Models (BasePage, QLEPage)
 ├── test_data/              # Excel data source (test_data.xlsx) with clean execution write-backs
 ├── test_runs/              # Self-contained run artifacts (HTML reports, logs, videos, traces)

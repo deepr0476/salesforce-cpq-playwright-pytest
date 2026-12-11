@@ -14,7 +14,7 @@ def test_user_can_create_quote_with_product_without_approval(cpq_workflow: CPQWo
     started = time.time()
     ctx = cpq_workflow.load_scenario_data()
     status = "FAILED"
-    error_message =  ""
+    error_message = ""
 
     try:
         # 1. Headless API Data Staging & Faker Assertions (Account, Contact, Opp, Quote)
